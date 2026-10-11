@@ -2,3 +2,4 @@
 2026-10-10T14:12:53+07:00 - feat(ai): integrate Gemini 2.5 Flash prompt pipeline for Viet Phuc remix
 2026-10-10T16:40:56+07:00 - feat(ui): add traditional garment selector and cultural context cards
 2026-10-11T10:25:34+07:00 - fix(ai): handle rate-limit retries and graceful fallback error states
+2026-10-11T23:41:12+07:00 - feat(game): embed An Visual Novel player and responsive iframe container

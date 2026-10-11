@@ -34,3 +34,4 @@
 2026-10-11T12:18:16+07:00 - docs: add live demo links, screenshots, and local setup instructions
 2026-10-11T13:30:01+07:00 - feat(ui): scaffold React 19 + Vite 6 layout for Vong Canh Y Phuc
 2026-10-11T14:03:33+07:00 - feat(ai): integrate Gemini 2.5 Flash prompt pipeline for Viet Phuc remix
+2026-10-11T14:32:18+07:00 - feat(ui): add traditional garment selector and cultural context cards

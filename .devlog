@@ -5,3 +5,4 @@
 2026-10-11T23:41:12+07:00 - feat(game): embed An Visual Novel player and responsive iframe container
 2026-10-12T14:28:55+07:00 - fix(ui): refine mobile viewport spacing and typography hierarchy
 2026-10-12T16:26:15+07:00 - feat(deploy): configure GitHub Actions workflow for GitHub Pages build
+2026-10-12T16:36:03+07:00 - fix(vite): set base path for static asset resolution on Pages

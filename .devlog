@@ -16,3 +16,4 @@
 2026-10-15T16:36:30+07:00 - fix(ui): refine mobile viewport spacing and typography hierarchy
 2026-10-15T16:43:19+07:00 - feat(deploy): configure GitHub Actions workflow for GitHub Pages build
 2026-10-16T11:39:01+07:00 - fix(vite): set base path for static asset resolution on Pages
+2026-10-19T11:25:41+07:00 - refactor(src): split Gemini client service and prompt templates

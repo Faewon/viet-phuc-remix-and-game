@@ -23,3 +23,4 @@
 2026-10-22T21:49:10+07:00 - feat(ui): add traditional garment selector and cultural context cards
 2026-10-23T15:49:46+07:00 - fix(ai): handle rate-limit retries and graceful fallback error states
 2026-10-23T17:26:06+07:00 - feat(game): embed An Visual Novel player and responsive iframe container
+2026-10-24T10:31:55+07:00 - fix(ui): refine mobile viewport spacing and typography hierarchy

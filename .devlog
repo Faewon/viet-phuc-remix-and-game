@@ -24,3 +24,4 @@
 2026-10-23T15:49:46+07:00 - fix(ai): handle rate-limit retries and graceful fallback error states
 2026-10-23T17:26:06+07:00 - feat(game): embed An Visual Novel player and responsive iframe container
 2026-10-24T10:31:55+07:00 - fix(ui): refine mobile viewport spacing and typography hierarchy
+2026-10-24T15:57:25+07:00 - feat(deploy): configure GitHub Actions workflow for GitHub Pages build

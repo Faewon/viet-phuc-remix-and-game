@@ -27,3 +27,4 @@
 2026-10-24T15:57:25+07:00 - feat(deploy): configure GitHub Actions workflow for GitHub Pages build
 2026-10-24T21:13:10+07:00 - fix(vite): set base path for static asset resolution on Pages
 2026-10-25T16:59:21+07:00 - refactor(src): split Gemini client service and prompt templates
+2026-10-25T19:14:51+07:00 - docs: add live demo links, screenshots, and local setup instructions

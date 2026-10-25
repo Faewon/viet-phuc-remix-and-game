@@ -28,3 +28,4 @@
 2026-10-24T21:13:10+07:00 - fix(vite): set base path for static asset resolution on Pages
 2026-10-25T16:59:21+07:00 - refactor(src): split Gemini client service and prompt templates
 2026-10-25T19:14:51+07:00 - docs: add live demo links, screenshots, and local setup instructions
+2026-10-25T20:26:50+07:00 - feat(ui): scaffold React 19 + Vite 6 layout for Vong Canh Y Phuc

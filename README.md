@@ -1,122 +1,165 @@
-# Vọng Cảnh Y Phục (An) · Việt Phục Remix & In-Browser AI Experience
+<div align="center">
+
+<img src="assets/banner.png" alt="Vọng Cảnh Y Phục (An) · Việt Phục Remix Banner" width="100%"/>
+
+# Vọng Cảnh Y Phục (An) · Việt Phục Remix
+
+**Digital Heritage Gallery, In-Browser Ren'Py Visual Novel & Gemini AI Fashion Co-Creation**
+
+*Kết nối di sản cổ phục 4 triều đại Lý – Trần – Lê – Nguyễn với thời trang đương đại qua triển lãm số tương tác, Visual Novel WebAssembly và Xưởng Remix tích hợp Google Gemini 2.5.*
+
+<br/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Gemini%20AI-2.5%20Flash%20%7C%20Pro-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini AI" />
-  <img src="https://img.shields.io/badge/React-19.x-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 19" />
-  <img src="https://img.shields.io/badge/Vite-6.x-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Ren'Py%20Engine-WebAssembly%20%2F%20HTML5-FF69B4?style=for-the-badge&logo=renpy&logoColor=white" alt="RenPy" />
-  <img src="https://img.shields.io/badge/Deploy-GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages" />
+  <a href="https://faewon.github.io/viet-phuc-remix-and-game/"><img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-0284C7.svg?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo"/></a>
+  <a href="https://faewon.itch.io/gameanvisualnovel"><img src="https://img.shields.io/badge/Play%20Game-Itch.io%20Wasm-FA5C5C.svg?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Play on Itch.io"/></a>
+  <a href="https://ai.google.dev/"><img src="https://img.shields.io/badge/Gemini%20AI-2.5%20Flash%20%7C%20Pro-4285F4.svg?style=for-the-badge&logo=google&logoColor=white" alt="Gemini AI"/></a>
+  <a href="https://react.dev/"><img src="https://img.shields.io/badge/Frontend-React%2019%20%2B%20Vite%206-61DAFB.svg?style=for-the-badge&logo=react&logoColor=black" alt="React 19 + Vite 6"/></a>
+  <a href="https://www.renpy.org/"><img src="https://img.shields.io/badge/Engine-Ren'Py%20WebAssembly-B91C1C.svg?style=for-the-badge" alt="Ren'Py Wasm"/></a>
 </p>
 
+[Trải Nghiệm Trực Tuyến](#trải-nghiệm-trực-tuyến-live-demos) •
+[Luồng Trải Nghiệm](#kiến-trúc-trải-nghiệm) •
+[3 Trụ Cột Cốt Lõi](#ba-trụ-cột-trải-nghiệm-cốt-lõi) •
+[Bộ Sưu Tập 4 Triều Đại](#phòng-trưng-bày-4-triều-đại) •
+[Tech Stack](#kiến-trúc-kỹ-thuật) •
+[Cài Đặt](#hướng-dẫn-cài-đặt--chạy-cục-bộ)
+
+</div>
+
 ---
 
-## 🌟 Trải Nghiệm Trực Tuyến (Live Demos)
-
-- 🌐 **Triển lãm Tương tác & AI Remix Studio:** [https://faewon.github.io/viet-phuc-remix-and-game/](https://faewon.github.io/viet-phuc-remix-and-game/)
-- 🎮 **Chơi Game Visual Novel Trên Trình Duyệt (Itch.io):** [https://faewon.itch.io/gameanvisualnovel](https://faewon.itch.io/gameanvisualnovel)
-- 📦 **Mã nguồn Visual Novel (Ren'Py Project):** [https://github.com/lenguyenthuha/ai-racer-2026-round-1](https://github.com/lenguyenthuha/ai-racer-2026-round-1)
+> [!IMPORTANT]
+> **BẢO TỒN HAY CÁCH TÂN?**
+>
+> **Vọng Cảnh Y Phục · Việt Phục Remix** là hệ sinh thái văn hóa số (*Digital Heritage & Interactive Edutainment Ecosystem*) được xây dựng cho cuộc thi **AI Arena / AI Racer 2026**. Dự án giúp thế hệ trẻ vừa nắm đúng quy chuẩn cổ phục qua 4 triều đại hoàng kim (**Lý, Trần, Lê Sơ, Nguyễn**), vừa tự tin "remix" di sản vào thời trang đương đại một cách văn minh, thẩm mỹ và có căn cứ lịch sử thông qua **Visual Novel In-Browser** và **Google Gemini AI**.
 
 ---
 
-## 📖 Giới Thiệu Dự Án
+## Trải Nghiệm Trực Tuyến (Live Demos)
 
-**Vọng Cảnh Y Phục · Việt Phục Remix** là một hệ sinh thái văn hóa số toàn diện (*Digital Heritage & Interactive Edutainment Ecosystem*), kết nối di sản cổ phục 4 triều đại hoàng kim Việt Nam (**Lý, Trần, Lê, Nguyễn**) với thời trang đương đại thông qua **Visual Novel In-Browser Game** và **Google Gemini AI**.
+| Trải Nghiệm | Liên Kết | Nền Tảng |
+| :--- | :--- | :--- |
+| **Triển Lãm Tương Tác & AI Remix Studio** | [faewon.github.io/viet-phuc-remix-and-game](https://faewon.github.io/viet-phuc-remix-and-game/) | GitHub Pages (React 19 + Vite 6) |
+| **Visual Novel: *An — Vọng Cảnh Y Phục*** | [faewon.itch.io/gameanvisualnovel](https://faewon.itch.io/gameanvisualnovel) | Itch.io (Ren'Py WebAssembly / HTML5) |
+| **Mã Nguồn Visual Novel (Ren'Py)** | [lenguyenthuha/ai-racer-2026-round-1](https://github.com/lenguyenthuha/ai-racer-2026-round-1) | Python / Ren'Py Engine |
 
-Dự án giải quyết mâu thuẫn muôn thuở giữa **"Bảo tồn"** và **"Cách tân"**: Giúp thế hệ trẻ không chỉ hiểu đúng, trân trọng quy chuẩn cổ phục lịch sử mà còn tự tin sáng tạo, "remix" di sản vào đời sống hiện đại một cách văn minh, thẩm mỹ và có căn cứ văn hóa.
+---
+
+## Kiến Trúc Trải Nghiệm
 
 ```mermaid
-graph LR
-    A[Phòng Triển Lãm 4 Triều Đại] -->|Nhập vai tìm hiểu gốc rễ| B[Visual Novel: An - Vọng Cảnh Y Phục]
-    B -->|Đúc kết triết lý di sản| C[Xưởng Sáng Tạo Remix AI]
-    C -->|Gemini AI đồng sáng tạo| D[Tác Phẩm Thời Trang Đương Đại Độc Bản]
+flowchart LR
+    Gallery["1. Phòng Triển Lãm 4 Triều Đại<br/>(Lý · Trần · Lê Sơ · Nguyễn)"] -- "Nhập vai tìm hiểu gốc rễ" --> VN["2. Visual Novel: An<br/>(4 Chương · 5 Kết Thúc · Wasm)"]
+    VN -- "Đúc kết triết lý di sản" --> Studio["3. Xưởng Việt Phục Remix<br/>(Streetwear · Cyberpunk · Minimalist)"]
+    Studio -- "Gemini 2.5 AI + LORE.md" --> Output["Tác Phẩm Thời Trang Đương Đại<br/>(Phân tích văn hóa & Curatorial Statement)"]
 ```
 
 ---
 
-## 🏛️ Ba Trụ Cột Trải Nghiệm Cốt Lõi
+## Ba Trụ Cột Trải Nghiệm Cốt Lõi
 
-### 1. 🏛️ Phòng Trưng Bày Số 4 Triều Đại (Interactive Digital Gallery)
-- Khám phá chi tiết phom dáng, kết cấu, hoa văn và mỹ học qua 4 thời kỳ:
-  - **Nhà Lý (1009 – 1225):** Áo Giao Lĩnh thanh tao, hoa văn hoa sen, lá đề gốm, tinh thần Phật giáo thanh tịnh.
-  - **Nhà Trần (1225 – 1400):** Áo Viên Lĩnh (cổ tròn), vải mộc mạc, đậm chất Hào khí Đông A và tinh thần thượng võ.
-  - **Nhà Lê Sơ (1428 – 1527):** Trang phục quy củ, thêu rồng phượng tinh xảo, mây tản, sóng nước, đại diện thời kỳ cực thịnh.
-  - **Nhà Nguyễn (1802 – 1945):** Áo Nhật Bình cổ viền ngũ sắc, thân áo dệt gấm thêu bát bửu ngũ hành rực rỡ.
-- Bóc tách cấu trúc trang phục: Cổ áo, tay thụng, thân áo, đai lưng.
-
-### 2. 🎮 In-Browser Visual Novel Game: *"An: Vọng Cảnh Y Phục"*
-- **Cốt truyện:** Người chơi hóa thân thành An – nhà thiết kế trẻ tại Hà Nội năm 2026, sau khi bị chỉ trích vì bộ sưu tập cách tân hời hợt, đã trải qua chuyến hành trình xuyên không kỳ ảo về 4 triều đại. An được gặp gỡ, học hỏi từ các nghệ nhân, thợ dệt, thợ thêu cổ xưa để thấu hiểu: *"Cổ phục không phải chiếc lồng giam giữ sáng tạo, mà là gốc rễ nâng cánh cho bản sắc"*.
-- **Cấu trúc kịch bản:**
-  - 4 Chương thời đại với hệ thống phân nhánh lựa chọn (Choice-driven narrative).
-  - 5 Kết thúc (Endings) tùy thuộc vào tư duy bảo tồn và góc nhìn nghệ thuật của người chơi.
-- **Công nghệ In-Browser:** Chạy trực tiếp trên nền tảng WebAssembly (Wasm)/HTML5 từ Ren'Py Engine, không cần tải hay cài đặt, hỗ trợ lưu/tải màn chơi (Save/Load) trực tiếp trên trình duyệt.
-
-### 3. 🎨 Xưởng Sáng Tạo Việt Phục Remix (Gemini AI Co-Creation Studio)
-- Người dùng chọn một trang phục cổ và một phong cách hiện đại (*Streetwear, Cyberpunk, Avant-garde, Minimalist, Haute Couture*).
-- **Gemini AI đảm nhận vai trò Cố vấn Văn hóa & Giám đốc Sáng tạo AI:**
-  - **Phân tích tương thích văn hóa:** Chỉ rõ điểm giao thoa hài hòa và các ranh giới cấm kỵ cần tránh.
-  - **Đề xuất kỹ thuật & chất liệu:** Gợi ý phối màu ngũ hành, phối chất liệu tơ tằm cổ truyền với denim hoặc sợi dệt kỹ thuật số hiện đại.
-  - **Tạo tuyên ngôn thiết kế (Curatorial Statement):** Lời bình truyền cảm hứng giải thích triết lý bản sắc đằng sau thiết kế remix.
-
----
-
-## 🛠️ Kiến Trúc Kỹ Thuật (Tech Stack)
-
-| Phân hệ | Công nghệ sử dụng | Chức năng |
+| 1 · Phòng Trưng Bày Số | 2 · Visual Novel *"An"* | 3 · Xưởng Remix Gemini AI |
 | :--- | :--- | :--- |
-| **Frontend Web** | React 19, TypeScript, Vite, Tailwind CSS v4, Framer Motion | Giao diện triển lãm, âm thanh, animation tương tác cao |
-| **Game Engine** | Ren'Py Engine (Python) $\rightarrow$ Emscripten / WebAssembly (Wasm) | Động cơ Visual Novel chạy in-browser qua iframe sandbox |
-| **Generative AI** | Google Gemini API (`@google/genai`) | Phân tích văn hóa, đồng sáng tạo concept thiết kế |
-| **Knowledge Base** | Domain-Specific Lore (`LORE.md`) | Bộ tri thức neo chuẩn lịch sử chống Hallucination cho AI |
-| **Hosting & CI/CD** | GitHub Actions, GitHub Pages, Itch.io CDN | Tự động hóa build và phân phối toàn cầu |
+| • Phom dáng, kết cấu, hoa văn 4 triều đại<br/>• Bóc tách cổ áo, tay thụng, thân áo, đai lưng<br/>• Chú giải mỹ học lịch sử trực quan<br/>• Timeline tương tác & hiệu ứng Framer Motion | • Hóa thân thành An (nhà thiết kế trẻ, Hà Nội 2026)<br/>• **4 Chương** xuyên không gặp nghệ nhân cổ xưa<br/>• **5 Kết thúc (Endings)** theo lựa chọn người chơi<br/>• Chạy trực tiếp trên trình duyệt (Wasm, Save/Load) | • Kết hợp cổ phục với *Streetwear, Cyberpunk, Avant-garde, Minimalist, Haute Couture*<br/>• Phân tích tương thích & ranh giới văn hóa<br/>• Đề xuất phối màu ngũ hành & chất liệu<br/>• Sinh *Curatorial Statement* chống Hallucination |
+
+### Phòng Trưng Bày 4 Triều Đại
+
+<div align="center">
+  <table>
+    <tr>
+      <td width="25%" align="center">
+        <img src="src/assets/images/garment_ly_dynasty_1791359677461.jpg" alt="Cổ phục Nhà Lý" width="100%"/>
+        <br/><sub><b>Nhà Lý (1009–1225)</b><br/>Áo Giao Lĩnh thanh tao, hoa sen & lá đề gốm</sub>
+      </td>
+      <td width="25%" align="center">
+        <img src="src/assets/images/garment_tran_dynasty_1791359689564.jpg" alt="Cổ phục Nhà Trần" width="100%"/>
+        <br/><sub><b>Nhà Trần (1225–1400)</b><br/>Áo Viên Lĩnh cổ tròn, Hào khí Đông A</sub>
+      </td>
+      <td width="25%" align="center">
+        <img src="src/assets/images/garment_le_dynasty_1791359700042.jpg" alt="Cổ phục Nhà Lê Sơ" width="100%"/>
+        <br/><sub><b>Nhà Lê Sơ (1428–1527)</b><br/>Quy củ, thêu rồng phượng & mây tản</sub>
+      </td>
+      <td width="25%" align="center">
+        <img src="src/assets/images/garment_nguyen_dynasty_1791359710243.jpg" alt="Cổ phục Nhà Nguyễn" width="100%"/>
+        <br/><sub><b>Nhà Nguyễn (1802–1945)</b><br/>Áo Nhật Bình cổ ngũ sắc & bát bửu</sub>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
-## 🚀 Hướng Dẫn Cài Đặt & Chạy Cục Bộ (Local Development)
+## Kiến Trúc Kỹ Thuật
 
-### Yêu cầu tiên quyết:
-- **Node.js** >= 18.x
-- **npm** >= 9.x
+| Phân Hệ | Công Nghệ Sử Dụng | Vai Trò |
+| :--- | :--- | :--- |
+| **Frontend Web** | React 19, TypeScript, Vite 6, Tailwind CSS v4, Framer Motion | Giao diện triển lãm số, timeline tương tác và chuyển động mượt mà |
+| **Game Engine** | Ren'Py Engine (Python) → Emscripten / WebAssembly (Wasm) | Visual Novel chạy trực tiếp in-browser qua iframe sandbox |
+| **Generative AI** | Google Gemini API (`@google/genai`) | Cố vấn văn hóa, phân tích tương thích và đồng sáng tạo thiết kế |
+| **Knowledge Base** | Domain-Specific Lore (`src/data/eras.ts`) | Dữ liệu neo chuẩn lịch sử 4 triều đại giảm thiểu hallucination |
+| **Hosting & CI/CD** | GitHub Actions, GitHub Pages, Itch.io CDN | Tự động hóa build và triển khai liên tục |
+
+---
+
+## Hướng Dẫn Cài Đặt & Chạy Cục Bộ
+
+### Yêu Cầu Tiên Quyết
+- **Node.js** `>= 18.x` & **npm** `>= 9.x`
 - Gemini API Key từ [Google AI Studio](https://aistudio.google.com/)
 
-### Các bước cài đặt:
+### Khởi Chạy Local
 
-1. **Clone repository:**
-   ```bash
-   git clone https://github.com/Faewon/viet-phuc-remix-and-game.git
-   cd viet-phuc-remix-and-game
-   ```
+```bash
+git clone https://github.com/Faewon/viet-phuc-remix-and-game.git
+cd viet-phuc-remix-and-game
+npm install
+```
 
-2. **Cài đặt thư viện dependencies:**
-   ```bash
-   npm install
-   ```
+Tạo file `.env` tại thư mục gốc (tham khảo [`.env.example`](.env.example)):
 
-3. **Cấu hình biến môi trường:**
-   Tạo file `.env` tại thư mục gốc:
-   ```env
-   VITE_GEMINI_API_KEY="your_gemini_api_key_here"
-   ```
+```env
+VITE_GEMINI_API_KEY="your_gemini_api_key_here"
+```
 
-4. **Khởi chạy máy chủ phát triển (Dev Server):**
-   ```bash
-   npm run dev
-   ```
-   Mở trình duyệt tại: `http://localhost:5173/`
+Chạy máy chủ phát triển hoặc build production:
 
-5. **Build cho môi trường Production:**
-   ```bash
-   npm run build
-   ```
+```bash
+npm run dev     # Mở http://localhost:5173/
+npm run build   # Build bản production
+```
 
 ---
 
-## 👥 Đội Ngũ Phát Triển (Team)
+## Cấu Trúc Thư Mục
 
-- **Faewon (Khai Hoang)**: Kiến trúc hệ thống Web, tích hợp Gemini AI, tối ưu hóa giao diện và cấu hình CI/CD Deployment.
-- **Lê Nguyễn Thu Hà (lenguyenthuha)**: Biên kịch kịch bản Visual Novel *An*, nghiên cứu lịch sử cổ phục 4 triều đại, thiết kế đồ họa nhân vật và lập trình kịch bản Ren'Py.
+```text
+viet-phuc-remix-and-game/
+|-- assets/
+|   `-- banner.png                    # README hero banner
+|-- .github/workflows/
+|   `-- deploy.yml                    # CI/CD tự động deploy GitHub Pages
+|-- src/
+|   |-- assets/images/                # Tư liệu cổ phục 4 triều đại (Lý, Trần, Lê, Nguyễn)
+|   |-- components/
+|   |   |-- ExhibitionRoom.tsx        # Phòng triển lãm số tương tác
+|   |   |-- GameInstallationRoom.tsx  # Tích hợp Visual Novel An (Itch.io Wasm)
+|   |   |-- RemixRoom.tsx             # Xưởng sáng tạo Việt Phục Remix (Gemini AI)
+|   |   |-- GarmentViewer.tsx         # Trình xem chi tiết cấu trúc trang phục
+|   |   |-- HistoricalStory.tsx       # Chú giải lịch sử & mỹ học
+|   |   `-- TimelineRail.tsx          # Thanh điều hướng 4 triều đại
+|   |-- data/eras.ts                  # Dữ liệu chuẩn lịch sử 4 triều đại
+|   `-- App.tsx                       # Ứng dụng chính
+|-- .env.example                      # Mẫu cấu hình VITE_GEMINI_API_KEY
+|-- package.json                      # React 19, Vite 6, TypeScript, Tailwind v4
+`-- README.md                         # Tài liệu dự án
+```
 
 ---
 
-## 📜 Bản Quyền & Giấy Phép
+## Đội Ngũ Phát Triển & Giấy Phép
 
-Dự án được xây dựng phục vụ cuộc thi **AI Arena / AI Racer 2026** với mục đích giáo dục, tôn vinh và lan tỏa di sản văn hóa Việt Nam. Mọi tư liệu lịch sử được tham khảo và đối chiếu từ các nguồn phục dựng cổ phục uy tín.
+- **Faewon (Khai Hoang):** Kiến trúc hệ thống Web, tích hợp Gemini AI, tối ưu hóa giao diện và cấu hình CI/CD Deployment.
+- **Lê Nguyễn Thu Hà (`lenguyenthuha`):** Biên kịch Visual Novel *An*, nghiên cứu lịch sử cổ phục 4 triều đại, thiết kế nhân vật và lập trình kịch bản Ren'Py.
+
+Dự án được xây dựng cho **AI Arena / AI Racer 2026** với mục đích giáo dục, tôn vinh và lan tỏa di sản văn hóa Việt Nam.
